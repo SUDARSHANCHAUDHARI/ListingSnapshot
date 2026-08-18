@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-Versions your Play/App Store listing text over time and diffs changes. Point it at a file or a folder of listing text (title.txt, short.txt, full.txt, whatever). Stdlib only. Store: ~/Documents/ListingSnapshots/<app>/<timestamp>/
+Versions your Play/App Store listing text over time and diffs changes. Point it at a file or a folder of listing text; snapshots are stored under `~/Documents/ListingSnapshots/`. Stdlib only.
 
 ## Screenshot
 
