@@ -23,7 +23,7 @@ from datetime import datetime
 
 STORE = Path.home() / "Documents" / "ListingSnapshots"
 ABOUT = ("\n  ListingSnapshot v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 SAFE_APP = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
